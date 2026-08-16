@@ -1,0 +1,104 @@
+/* PanelShop — Product attributes / features (card grid, no title) */
+
+.panelshop-product-attributes-wrap {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.ps-product-attributes {
+  display: grid;
+  grid-template-columns: repeat(var(--ps-attr-cols, 2), minmax(0, 1fr));
+  gap: var(--ps-attr-gap, 10px);
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.ps-attr-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 6px;
+  min-width: 0;
+  min-height: 72px;
+  padding: 14px 16px;
+  background: var(--ps-attr-card-bg, var(--ps-surface-50, #f8fafc));
+  border: 1px solid var(--ps-attr-card-border, var(--ps-surface-100, #f1f5f9));
+  border-radius: var(--ps-attr-card-radius, var(--ps-radius, 12px));
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ps-attr-card:hover {
+  border-color: var(--ps-surface-200, #e2e8f0);
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
+}
+
+.ps-attr-label {
+  display: block;
+  width: 100%;
+  font-size: var(--ps-attr-label-size, 12px);
+  font-weight: var(--ps-fw-btn, 500);
+  line-height: 1.4;
+  color: var(--ps-attr-label-color, var(--ps-surface-500, #64748b));
+}
+
+.ps-attr-value {
+  display: block;
+  width: 100%;
+  font-size: var(--ps-attr-value-size, 14px);
+  font-weight: var(--ps-fw-title, 600);
+  line-height: 1.5;
+  color: var(--ps-attr-value-color, var(--ps-surface-800, #1e293b));
+  word-break: break-word;
+}
+
+@media (min-width: 769px) {
+  .ps-product-attributes {
+    gap: var(--ps-attr-gap, 12px);
+  }
+
+  .ps-attr-card {
+    min-height: 76px;
+    padding: 16px 18px;
+  }
+
+  .ps-attr-value {
+    font-size: var(--ps-attr-value-size, 15px);
+  }
+}
+
+@media (max-width: 480px) {
+  .ps-product-attributes {
+    gap: var(--ps-attr-gap, 8px);
+  }
+
+  .ps-attr-card {
+    min-height: 64px;
+    padding: 12px 14px;
+  }
+}
+
+.elementor-widget-panelshop_product_attributes,
+.elementor-widget-panelshop_product_attributes .elementor-widget-container {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box;
+}
+
+.elementor-widget-panelshop_product_attributes .panelshop-product-attributes-wrap {
+  width: 100%;
+  max-width: 100%;
+}

@@ -1,0 +1,44 @@
+/* PanelShop — Standalone product price widget */
+
+.panelshop-product-price-wrap {
+  display: inline-block;
+  width: fit-content;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  vertical-align: middle;
+}
+
+.panelshop-product-price-wrap .ps-product-price {
+  margin-bottom: 0;
+  font-family: var(--ps-font);
+}
+
+.panelshop-product-price-wrap .ps-price-final,
+.panelshop-product-price-wrap .ps-price-regular,
+.panelshop-product-price-wrap .ps-price-discount-badge,
+.panelshop-product-price-wrap .ps-price-range-from,
+.panelshop-product-price-wrap .ps-price-range-to {
+  font-family: var(--ps-font);
+}
+
+@media (max-width: 768px) {
+  :not(.elementor-widget-panelshop_product_price) .panelshop-product-price-wrap .ps-price-final {
+    font-size: clamp(20px, 5.5vw, 26px);
+  }
+
+  :not(.elementor-widget-panelshop_product_price) .panelshop-product-price-wrap .ps-toman-label {
+    font-size: 13px;
+  }
+
+  :not(.elementor-widget-panelshop_product_price) .panelshop-product-price-wrap .ps-price-regular {
+    font-size: 12px;
+  }
+
+  :not(.elementor-widget-panelshop_product_price) .panelshop-product-price-wrap .ps-price-discount-badge {
+    font-size: 10px;
+    padding: 1px 6px;
+  }
+}

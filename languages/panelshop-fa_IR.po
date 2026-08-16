@@ -1,0 +1,112 @@
+# Persian translation for PanelShop
+# Copyright (C) 2026 PanelShop
+# This file is distributed under the same license as the PanelShop package.
+msgid ""
+msgstr ""
+"Project-Id-Version: PanelShop 1.0.0\n"
+"Report-Msgid-Bugs-To: https://panelshop.ir\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: PanelShop <info@panelshop.ir>\n"
+"Language-Team: Persian\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "PanelShop"
+msgstr "پنل‌شاپ"
+
+msgid "PanelShop requires PHP 8.0 or higher."
+msgstr "پنل‌شاپ به PHP 8.0 یا بالاتر نیاز دارد."
+
+msgid "PanelShop requires WooCommerce 8.0 or higher to be installed and active."
+msgstr "پنل‌شاپ به ووکامرس 8.0 یا بالاتر نیاز دارد."
+
+msgid "Login or Register"
+msgstr "ورود یا ثبت‌نام"
+
+msgid "Continue"
+msgstr "ادامه"
+
+msgid "Back"
+msgstr "بازگشت"
+
+msgid "Save"
+msgstr "ذخیره"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Loading..."
+msgstr "در حال بارگذاری..."
+
+msgid "An error occurred."
+msgstr "خطایی رخ داد."
+
+msgid "Invalid phone number."
+msgstr "شماره موبایل نامعتبر است."
+
+msgid "Invalid OTP code."
+msgstr "کد تأیید نامعتبر است."
+
+msgid "Thank you for your order!"
+msgstr "از خرید شما متشکریم!"
+
+msgid "Settings saved successfully!"
+msgstr "تنظیمات با موفقیت ذخیره شد!"
+
+msgid "General Settings"
+msgstr "تنظیمات عمومی"
+
+msgid "Appearance & Branding"
+msgstr "ظاهر و برندینگ"
+
+msgid "User Dashboard"
+msgstr "داشبورد کاربری"
+
+msgid "Checkout"
+msgstr "تسویه حساب"
+
+msgid "Login / Register"
+msgstr "ورود / ثبت‌نام"
+
+msgid "OTP"
+msgstr "رمز یکبار مصرف"
+
+msgid "SMS Service"
+msgstr "سرویس پیامک"
+
+msgid "Notifications"
+msgstr "اعلان‌ها"
+
+msgid "Security"
+msgstr "امنیت"
+
+msgid "Integrations"
+msgstr "یکپارچه‌سازی"
+
+msgid "Elementor Widgets"
+msgstr "ویجت‌های المنتور"
+
+msgid "Save Settings"
+msgstr "ذخیره تنظیمات"
+
+msgid "Reset"
+msgstr "بازنشانی"
+
+msgid "Please log in to view your dashboard."
+msgstr "لطفاً برای مشاهده داشبورد وارد شوید."
+
+msgid "Shopping Cart"
+msgstr "سبد خرید"
+
+msgid "Proceed to Checkout"
+msgstr "ادامه به تسویه حساب"
+
+msgid "New order #%s received."
+msgstr "سفارش جدید #%s دریافت شد."
+
+msgid "PanelShop test message."
+msgstr "پیام تست پنل‌شاپ."

@@ -1,0 +1,4 @@
+# PanelShop fonts directory
+# Vazirmatn is loaded via Google Fonts CDN in frontend.css and admin.css
+# To self-host, download from https://github.com/rastikerdar/vazirmatn
+# and place .woff2 files in this directory.

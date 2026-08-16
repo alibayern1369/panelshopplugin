@@ -1,0 +1,28 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+credentials.json
+*.pem
+
+# Dependencies / build
+node_modules/
+vendor/
+composer.lock
+npm-debug.log*
+yarn-error.log*
+
+# WordPress local clutter
+.wp-env.json
+.phpunit.result.cache

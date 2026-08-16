@@ -1,0 +1,131 @@
+/* PanelShop — product add-to-cart */
+.panelshop-product-cart {
+  width: 100%;
+  max-width: 100%;
+}
+
+.ps-product-cart-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ps-product-qty-pill {
+  flex-shrink: 0;
+}
+
+.ps-product-add-btn {
+  width: 100%;
+  min-height: var(--ps-field-height, 48px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.ps-product-checkout-link {
+  flex: 1;
+  min-width: 0;
+  min-height: var(--ps-field-height, 48px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.ps-product-checkout-link svg {
+  flex-shrink: 0;
+}
+
+.ps-product-out-of-stock {
+  width: 100%;
+  min-height: var(--ps-field-height, 48px);
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.ps-product-cart-message {
+  margin-top: 10px;
+  font-size: 13px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  line-height: 1.5;
+}
+
+.ps-product-cart-message.success {
+  background: var(--ps-accent-50, #ecfdf5);
+  color: var(--ps-accent-600, #16a34a);
+}
+
+.ps-product-cart-message.error {
+  background: #fef2f2;
+  color: var(--ps-error, #dc2626);
+}
+
+.panelshop-product-cart.is-loading .ps-qty-btn,
+.panelshop-product-cart.is-loading .ps-product-add-btn {
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+.panelshop-product-cart .ps-qty-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 6px;
+  border: 2px solid var(--ps-surface-200);
+  border-radius: 999px;
+  background: #fff;
+}
+
+.panelshop-product-cart .ps-qty-btn {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 999px;
+  background: var(--ps-surface-100);
+  color: var(--ps-surface-700);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s, color 0.15s;
+}
+
+.panelshop-product-cart .ps-qty-btn:hover {
+  background: var(--ps-primary-100);
+  color: var(--ps-primary-700);
+}
+
+.ps-product-qty-value {
+  min-width: 28px;
+  text-align: center;
+  font-weight: var(--ps-fw-heading);
+  font-size: 15px;
+  color: var(--ps-surface-800);
+}
+
+@media (max-width: 480px) {
+  .ps-product-cart-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ps-product-checkout-link {
+    width: 100%;
+  }
+
+  .ps-product-qty-pill {
+    justify-content: center;
+    width: 100%;
+  }
+}

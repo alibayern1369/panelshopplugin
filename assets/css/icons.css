@@ -1,0 +1,50 @@
+/**
+ * Local icon placeholders (no emoji / external CDN).
+ */
+.ps-icon-svg {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ps-icon-svg svg {
+  display: block;
+}
+
+.ps-thumb-placeholder,
+.ps-icon-box-package {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ps-surface-100);
+  color: var(--ps-surface-400);
+  border-radius: 8px;
+}
+
+.ps-method-emoji .ps-icon-svg {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--ps-surface-100);
+  color: var(--ps-primary-600);
+}
+
+.ps-summary-item-thumb.ps-thumb-placeholder,
+.ps-cart-item-thumb.ps-thumb-placeholder {
+  width: 56px;
+  height: 56px;
+  min-width: 56px;
+}
+
+.ps-thankyou-icon {
+  display: inline-flex;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--ps-accent-100);
+  color: var(--ps-accent-600);
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}

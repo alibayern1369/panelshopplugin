@@ -1,0 +1,425 @@
+/* PanelShop Auth — scoped form UI (works with Elementor + theme resets) */
+
+.panelshop-auth {
+  color: var(--ps-surface-800, #1e293b);
+  box-sizing: border-box;
+}
+
+.panelshop-auth *,
+.panelshop-auth *::before,
+.panelshop-auth *::after {
+  box-sizing: border-box;
+}
+
+.panelshop-auth .ps-form-group {
+  margin-bottom: 16px;
+}
+
+.panelshop-auth .ps-form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ps-surface-700, #334155);
+  margin-bottom: 8px;
+}
+
+.panelshop-auth .ps-auth-logo {
+  width: 64px;
+  height: 64px;
+  overflow: hidden;
+}
+
+.panelshop-auth .ps-auth-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: var(--ps-radius-lg);
+}
+
+.panelshop-auth .ps-input,
+.panelshop-auth input.ps-input,
+.panelshop-auth #ps-phone,
+.panelshop-auth #ps-first-name,
+.panelshop-auth #ps-last-name {
+  width: 100%;
+  padding: 14px 16px;
+  background: var(--ps-surface-50, #f8fafc);
+  border: 1px solid var(--ps-surface-200, #e2e8f0);
+  border-radius: var(--ps-radius, 12px);
+  font-size: 16px;
+  font-family: inherit;
+  color: var(--ps-surface-800, #1e293b);
+  line-height: 1.5;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  -webkit-appearance: none;
+  appearance: none;
+  box-shadow: none;
+  margin: 0;
+}
+
+.panelshop-auth .ps-input:focus,
+.panelshop-auth #ps-phone:focus {
+  border-color: var(--ps-primary-400, #60a5fa);
+  box-shadow: 0 0 0 4px var(--ps-primary-50, #eff6ff);
+}
+
+.panelshop-auth .ps-input-icon {
+  position: relative;
+}
+
+.panelshop-auth .ps-input-icon svg {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--ps-surface-400, #94a3b8);
+  pointer-events: none;
+}
+
+.panelshop-auth .ps-input-icon .ps-input,
+.panelshop-auth .ps-input-icon #ps-phone {
+  padding-right: 44px;
+}
+
+.panelshop-auth .ps-btn,
+.panelshop-auth button.ps-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 24px;
+  border-radius: var(--ps-radius, 12px);
+  font-size: 15px;
+  font-weight: 700;
+  font-family: inherit;
+  line-height: 1.4;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+  transition: background 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+  -webkit-appearance: none;
+  appearance: none;
+  box-shadow: none;
+  margin: 0;
+}
+
+.panelshop-auth .ps-btn-primary,
+.panelshop-auth #ps-phone-submit,
+.panelshop-auth #ps-register-submit {
+  background: var(--ps-primary-600, #2563eb);
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.25);
+}
+
+.panelshop-auth .ps-btn-primary:hover,
+.panelshop-auth #ps-phone-submit:hover,
+.panelshop-auth #ps-register-submit:hover {
+  background: var(--ps-primary-700, #1d4ed8);
+}
+
+.panelshop-auth .ps-btn-primary:active,
+.panelshop-auth #ps-phone-submit:active {
+  transform: scale(0.98);
+}
+
+.panelshop-auth .ps-btn-primary:disabled,
+.panelshop-auth #ps-phone-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.panelshop-auth .ps-btn-block {
+  width: 100%;
+  margin-top: 4px;
+}
+
+.panelshop-auth .ps-info-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--ps-primary-50, #eff6ff);
+  border: 1px solid var(--ps-primary-100, #dbeafe);
+  border-radius: var(--ps-radius, 12px);
+  margin-top: 16px;
+}
+
+.panelshop-auth .ps-info-box svg {
+  color: var(--ps-primary-500, #3b82f6);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.panelshop-auth .ps-info-box p {
+  font-size: 12px;
+  color: var(--ps-primary-700, #1d4ed8);
+  margin: 0;
+  line-height: 1.65;
+}
+
+.panelshop-auth .ps-auth-error {
+  display: none;
+  margin-top: 12px;
+  margin-bottom: 0;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: #fef2f2;
+  color: #dc2626;
+  font-size: 13px;
+  text-align: center;
+  border: 1px solid #fecaca;
+}
+
+.panelshop-auth .ps-dev-code {
+  display: none;
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: #fffbeb;
+  border: 1px dashed #f59e0b;
+  border-radius: 10px;
+  font-size: 13px;
+  color: #b45309;
+  text-align: center;
+  font-family: monospace;
+  direction: ltr;
+}
+
+.panelshop-auth .ps-auth-steps {
+  display: flex;
+}
+
+.panelshop-auth .ps-auth-step.ps-step-success-active .ps-auth-steps {
+  display: flex;
+}
+
+.panelshop-auth .ps-step.done span::before {
+  content: '✓';
+}
+
+.panelshop-auth .ps-step.done span {
+  font-size: 0;
+}
+
+.panelshop-auth .ps-step.done span::before {
+  font-size: 12px;
+}
+
+@keyframes ps-auth-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.panelshop-auth .ps-auth-step[style*="block"] {
+  animation: ps-auth-fade-in 0.35s ease-out;
+}
+
+/* Step headers */
+.panelshop-auth .ps-step-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.panelshop-auth .ps-step-header h2 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 8px;
+  color: var(--ps-surface-800, #1e293b);
+}
+
+.panelshop-auth .ps-step-header p {
+  font-size: 14px;
+  color: var(--ps-surface-400, #94a3b8);
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* OTP step */
+.panelshop-auth .ps-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: none;
+  color: var(--ps-surface-400, #94a3b8);
+  font-size: 14px;
+  font-family: inherit;
+  cursor: pointer;
+  margin-bottom: 16px;
+  padding: 0;
+}
+
+.panelshop-auth .ps-back-btn:hover {
+  color: var(--ps-surface-600, #475569);
+}
+
+.panelshop-auth .ps-otp-icon {
+  width: 64px;
+  height: 64px;
+  background: var(--ps-primary-50, #eff6ff);
+  border-radius: var(--ps-radius-lg, 16px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  color: var(--ps-primary-500, #3b82f6);
+}
+
+.panelshop-auth .ps-otp-inputs {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px 0 12px;
+  flex-wrap: wrap;
+}
+
+.panelshop-auth .ps-otp-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.panelshop-auth .ps-otp-input {
+  width: 48px;
+  height: 56px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  border: 2px solid var(--ps-surface-200, #e2e8f0) !important;
+  border-radius: var(--ps-radius, 12px);
+  background: #fff !important;
+  background-image: none !important;
+  color: var(--ps-surface-900, #0f172a) !important;
+  direction: ltr;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+  font-family: inherit;
+  padding: 0;
+  margin: 0;
+  -webkit-appearance: none;
+  appearance: none;
+  box-shadow: none;
+}
+
+.panelshop-auth .ps-otp-input:focus {
+  border-color: var(--ps-primary-500, #3b82f6) !important;
+  box-shadow: 0 0 0 4px var(--ps-primary-100, #dbeafe);
+}
+
+.panelshop-auth .ps-otp-input.filled {
+  border-color: var(--ps-primary-500, #3b82f6) !important;
+  background: rgba(59, 130, 246, 0.06) !important;
+}
+
+.panelshop-auth .ps-clear-otp {
+  display: block;
+  margin: 0 auto 16px;
+  background: none;
+  border: none;
+  font-size: 12px;
+  color: var(--ps-surface-400, #94a3b8);
+  cursor: pointer;
+  font-family: inherit;
+  padding: 4px 8px;
+}
+
+.panelshop-auth .ps-clear-otp:hover {
+  color: var(--ps-surface-600, #475569);
+}
+
+.panelshop-auth .ps-resend-area {
+  text-align: center;
+  margin-top: 8px;
+}
+
+.panelshop-auth .ps-resend-area p {
+  font-size: 14px;
+  color: var(--ps-surface-400, #94a3b8);
+  margin: 0;
+}
+
+.panelshop-auth #ps-countdown {
+  font-family: monospace;
+  font-weight: 700;
+  color: var(--ps-primary-600, #2563eb);
+}
+
+.panelshop-auth .ps-resend-btn {
+  background: none;
+  border: none;
+  color: var(--ps-primary-600, #2563eb);
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  font-family: inherit;
+  padding: 8px 12px;
+}
+
+.panelshop-auth .ps-resend-btn:hover {
+  color: var(--ps-primary-700, #1d4ed8);
+}
+
+.panelshop-auth .ps-new-user-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  font-size: 12px;
+  background: #fffbeb;
+  color: #d97706;
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.panelshop-auth .ps-loading-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--ps-primary-600, #2563eb);
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 16px;
+}
+
+.panelshop-auth .ps-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--ps-primary-200, #bfdbfe);
+  border-top-color: var(--ps-primary-600, #2563eb);
+  border-radius: 50%;
+  animation: ps-auth-spin 0.8s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes ps-auth-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.panelshop-auth #ps-otp-error,
+.panelshop-auth #ps-register-error {
+  margin-top: 12px;
+}
+
+@media (max-width: 480px) {
+  .panelshop-auth .ps-otp-input {
+    width: 42px;
+    height: 50px;
+    font-size: 18px;
+  }
+
+  .panelshop-auth .ps-otp-inputs {
+    gap: 8px;
+  }
+}

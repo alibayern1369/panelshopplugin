@@ -1,0 +1,455 @@
+/* PanelShop — Thank you / order success (scoped) */
+
+.panelshop-thank-you {
+  min-height: 100vh;
+  background: linear-gradient(160deg, var(--ps-accent-50, #f0fdf4) 0%, #fff 45%, var(--ps-primary-50, #eff6ff) 100%);
+  padding: 32px 16px 48px;
+  color: var(--ps-surface-800, #1e293b);
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.panelshop-thank-you *,
+.panelshop-thank-you *::before,
+.panelshop-thank-you *::after {
+  box-sizing: border-box;
+}
+
+.panelshop-thank-you .ps-thank-you-wrap {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.panelshop-thank-you .ps-thank-you-hero {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.panelshop-thank-you .ps-thank-you-hero .ps-success-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  background: var(--ps-accent-100, #dcfce7);
+  color: var(--ps-accent-600, #16a34a);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.panelshop-thank-you .ps-success-icon .ps-pulse-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid var(--ps-accent-400, #4ade80);
+  animation: ps-thank-you-pulse 1.8s ease-out infinite;
+  pointer-events: none;
+}
+
+@keyframes ps-thank-you-pulse {
+  0% { transform: scale(0.92); opacity: 0.75; }
+  100% { transform: scale(1.35); opacity: 0; }
+}
+
+.panelshop-thank-you .ps-thank-you-hero h1 {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 8px;
+  line-height: 1.35;
+  color: var(--ps-surface-900, #0f172a);
+}
+
+.panelshop-thank-you .ps-thank-you-hero p {
+  color: var(--ps-surface-500, #64748b);
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.panelshop-thank-you .ps-thank-you-card {
+  background: #fff;
+  border-radius: var(--ps-radius-xl, 20px);
+  border: 1px solid var(--ps-surface-100, #f1f5f9);
+  box-shadow: var(--ps-shadow-lg, 0 8px 32px rgba(15, 23, 42, 0.08));
+  overflow: hidden;
+  margin-bottom: 20px;
+  text-align: right;
+  max-width: none;
+  padding: 0;
+}
+
+.panelshop-thank-you .ps-thank-you-banner {
+  padding: 20px;
+  background: linear-gradient(135deg, var(--ps-primary-500, #3b82f6), var(--ps-primary-700, #1d4ed8));
+  color: #fff;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.panelshop-thank-you .ps-thank-you-banner > div:nth-child(3) {
+  grid-column: 1 / -1;
+}
+
+.panelshop-thank-you .ps-thank-you-banner label {
+  display: block;
+  font-size: 12px;
+  opacity: 0.9;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.panelshop-thank-you .ps-thank-you-banner strong {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.panelshop-thank-you .ps-tracking-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.panelshop-thank-you .ps-tracking-code {
+  font-family: ui-monospace, monospace;
+  font-size: 14px;
+  font-weight: 700;
+  direction: ltr;
+}
+
+.panelshop-thank-you .ps-copy-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.panelshop-thank-you .ps-copy-btn:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.panelshop-thank-you .ps-thank-you-body {
+  padding: 20px;
+}
+
+.panelshop-thank-you .ps-status-timeline {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  gap: 4px;
+}
+
+.panelshop-thank-you .ps-status-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  text-align: center;
+  min-width: 0;
+}
+
+.panelshop-thank-you .ps-status-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--ps-surface-100, #f1f5f9);
+  color: var(--ps-surface-400, #94a3b8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  flex-shrink: 0;
+}
+
+.panelshop-thank-you .ps-status-step.done .ps-status-dot {
+  background: var(--ps-accent-500, #22c55e);
+  color: #fff;
+}
+
+.panelshop-thank-you .ps-status-step.current .ps-status-dot {
+  background: var(--ps-primary-500, #3b82f6);
+  color: #fff;
+}
+
+.panelshop-thank-you .ps-status-step span {
+  font-size: 10px;
+  color: var(--ps-surface-400, #94a3b8);
+  line-height: 1.35;
+  font-weight: 500;
+}
+
+.panelshop-thank-you .ps-status-step.done span,
+.panelshop-thank-you .ps-status-step.current span {
+  color: var(--ps-accent-600, #16a34a);
+  font-weight: 600;
+}
+
+.panelshop-thank-you .ps-status-step.current span {
+  color: var(--ps-primary-700, #1d4ed8);
+}
+
+.panelshop-thank-you .ps-thank-you-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.panelshop-thank-you .ps-detail-box {
+  padding: 14px;
+  background: var(--ps-surface-50, #f8fafc);
+  border-radius: var(--ps-radius, 12px);
+  border: 1px solid var(--ps-surface-100, #f1f5f9);
+}
+
+.panelshop-thank-you .ps-detail-box label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ps-surface-400, #94a3b8);
+  margin-bottom: 6px;
+}
+
+.panelshop-thank-you .ps-detail-box p {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ps-surface-800, #1e293b);
+  line-height: 1.55;
+}
+
+.panelshop-thank-you .ps-thank-you-products h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0 0 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--ps-surface-100, #f1f5f9);
+  color: var(--ps-surface-800, #1e293b);
+}
+
+.panelshop-thank-you .ps-thank-you-product {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+}
+
+.panelshop-thank-you .ps-thank-you-product img,
+.panelshop-thank-you .ps-thank-you-product .ps-thumb {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--ps-surface-100, #f1f5f9);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.panelshop-thank-you .ps-thank-you-product .ps-thumb-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ps-surface-400, #94a3b8);
+}
+
+.panelshop-thank-you .ps-thank-you-product-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.panelshop-thank-you .ps-thank-you-product-name {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ps-surface-800, #1e293b);
+  line-height: 1.4;
+}
+
+.panelshop-thank-you .ps-thank-you-product-qty {
+  margin: 4px 0 0;
+  font-size: 11px;
+  color: var(--ps-surface-400, #94a3b8);
+}
+
+.panelshop-thank-you .ps-thank-you-product-price {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ps-primary-600, #2563eb);
+  flex-shrink: 0;
+}
+
+.panelshop-thank-you .ps-thank-you-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 14px;
+  margin-top: 8px;
+  border-top: 1px solid var(--ps-surface-100, #f1f5f9);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ps-surface-700, #334155);
+}
+
+.panelshop-thank-you .ps-thank-you-total span:last-child {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ps-primary-600, #2563eb);
+}
+
+.panelshop-thank-you .ps-thank-you-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.panelshop-thank-you .ps-thank-you-actions .ps-btn {
+  flex: 1;
+  min-width: 140px;
+  font-family: inherit;
+  font-weight: 600;
+  border-radius: var(--ps-radius, 12px);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.panelshop-thank-you .ps-btn-primary:hover {
+  background: var(--ps-primary-700, #1d4ed8);
+}
+
+.panelshop-thank-you .ps-btn-outline:hover {
+  border-color: var(--ps-primary-300, #93c5fd);
+  color: var(--ps-primary-700, #1d4ed8);
+  background: var(--ps-primary-50, #eff6ff);
+}
+
+.panelshop-thank-you .ps-btn-primary {
+  background: var(--ps-primary-600, #2563eb);
+  color: #fff;
+  border: none;
+  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.25);
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.panelshop-thank-you .ps-btn-outline {
+  background: #fff;
+  color: var(--ps-surface-700, #334155);
+  border: 1px solid var(--ps-surface-200, #e2e8f0);
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.panelshop-thank-you .ps-btn-lg {
+  padding: 14px 20px;
+  font-size: 14px;
+}
+
+.panelshop-thank-you .ps-delivery-estimate {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 14px 16px;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: var(--ps-radius, 12px);
+}
+
+.panelshop-thank-you .ps-delivery-estimate svg {
+  color: #d97706;
+  flex-shrink: 0;
+}
+
+.panelshop-thank-you .ps-delivery-estimate strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #92400e;
+  margin-bottom: 2px;
+}
+
+.panelshop-thank-you .ps-delivery-estimate p {
+  margin: 0;
+  font-size: 12px;
+  color: #b45309;
+  line-height: 1.5;
+}
+
+.panelshop-thank-you .ps-thank-you-empty {
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.panelshop-thank-you .ps-thank-you-empty p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ps-surface-500, #64748b);
+}
+
+@media (max-width: 768px) {
+  .panelshop-thank-you {
+    padding: 20px 12px 40px;
+  }
+
+  .panelshop-thank-you .ps-thank-you-hero h1 {
+    font-size: 18px;
+  }
+
+  .panelshop-thank-you .ps-thank-you-hero p {
+    font-size: 14px;
+  }
+
+  .panelshop-thank-you .ps-thank-you-hero .ps-success-icon {
+    width: 68px;
+    height: 68px;
+  }
+
+  .panelshop-thank-you .ps-thank-you-banner {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .panelshop-thank-you .ps-thank-you-banner strong {
+    font-size: 16px;
+  }
+
+  .panelshop-thank-you .ps-thank-you-body {
+    padding: 16px;
+  }
+
+  .panelshop-thank-you .ps-thank-you-details {
+    grid-template-columns: 1fr;
+  }
+
+  .panelshop-thank-you .ps-status-step span {
+    font-size: 9px;
+  }
+
+  .panelshop-thank-you .ps-thank-you-actions {
+    flex-direction: column;
+  }
+
+  .panelshop-thank-you .ps-thank-you-actions .ps-btn {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .panelshop-thank-you .ps-thank-you-total span:last-child {
+    font-size: 16px;
+  }
+}

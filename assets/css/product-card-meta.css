@@ -1,0 +1,170 @@
+/* PanelShop — Product card meta row (price + colors) */
+
+.panelshop-product-card-meta {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.ps-product-card-meta {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ps-card-meta-gap, 6px);
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  min-height: var(--ps-card-meta-height, 22px);
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  direction: rtl;
+}
+
+.ps-product-card-meta.is-no-colors {
+  justify-content: flex-end;
+}
+
+.ps-product-card-meta.is-no-colors .ps-card-meta-price {
+  margin-inline-start: 0;
+}
+
+.ps-card-meta-colors {
+  flex: 0 0 auto;
+  min-width: 0;
+  max-width: 55%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.ps-card-meta-colors .ps-product-colors {
+  flex-wrap: nowrap;
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+}
+
+.ps-card-meta-price {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 65%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.ps-product-price--compact {
+  display: inline-flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: clamp(2px, 1vw, 5px);
+  margin: 0;
+  padding: 0;
+  white-space: nowrap;
+  line-height: 1;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.ps-product-price--compact .ps-price-regular {
+  font-size: var(--ps-card-regular-size, clamp(9px, 2.8vw, 11px));
+  line-height: 1;
+  flex-shrink: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ps-product-price--compact .ps-price-discount-badge {
+  font-size: var(--ps-card-badge-size, clamp(8px, 2.4vw, 10px));
+  line-height: 1;
+  padding: 1px 4px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.ps-product-price--compact .ps-price-final {
+  font-size: var(--ps-card-price-size, clamp(11px, 3.6vw, 15px));
+  font-weight: var(--ps-fw-heading);
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.ps-product-price--compact .ps-price-final,
+.ps-product-price--compact .ps-price-regular,
+.ps-product-price--compact .ps-price-discount-badge {
+  font-family: var(--ps-font);
+}
+
+.ps-product-price--compact .ps-toman-label,
+.ps-product-price--compact .ps-currency-unit--text {
+  font-size: var(--ps-card-currency-size, clamp(9px, 2.8vw, 11px));
+  font-weight: 700;
+  line-height: 1;
+  flex-shrink: 0;
+  font-family: var(--ps-font);
+}
+
+.ps-product-price--compact .ps-currency-unit--svg .ps-currency-svg,
+.ps-product-price--compact .ps-currency-unit--inline svg {
+  height: var(--ps-currency-icon-height, var(--ps-currency-icon-height-compact, 16px));
+  width: auto;
+  max-width: var(--ps-currency-icon-max-width-compact, 4.2em);
+  object-fit: contain;
+}
+
+.panelshop-product-card-meta .ps-color-dot {
+  width: var(--ps-card-color-size, clamp(10px, 3.2vw, 14px));
+  height: var(--ps-card-color-size, clamp(10px, 3.2vw, 14px));
+  min-width: var(--ps-card-color-size, clamp(10px, 3.2vw, 14px));
+  min-height: var(--ps-card-color-size, clamp(10px, 3.2vw, 14px));
+}
+
+.panelshop-product-card-meta .ps-product-colors {
+  gap: var(--ps-card-color-gap, clamp(3px, 1vw, 5px));
+}
+
+.panelshop-product-card-meta .ps-color-dot--more .ps-color-dot-inner {
+  font-size: var(--ps-card-color-more-font, clamp(7px, 2.2vw, 9px));
+}
+
+.elementor-widget-panelshop_product_card_meta,
+.elementor-widget-panelshop_product_card_meta .elementor-widget-container,
+.elementor-widget-panelshop_product_card_meta .panelshop-product-card-meta {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box;
+}
+
+.elementor-widget-panelshop_product_card_meta .elementor-widget-container {
+  display: flex;
+  direction: rtl;
+}
+
+.elementor-widget-panelshop_product_card_meta .panelshop-product-card-meta {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+@media (min-width: 200px) {
+  .ps-product-card-meta {
+    flex-wrap: nowrap;
+  }
+}

@@ -1,0 +1,68 @@
+/* PanelShop — Product color swatches (loop cards, display only) */
+
+.panelshop-product-colors-wrap {
+  display: inline-block;
+  width: fit-content;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  vertical-align: middle;
+}
+
+.ps-product-colors {
+  display: inline-flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--ps-color-gap, 6px);
+  width: fit-content;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.ps-color-dot {
+  display: inline-flex;
+  flex: 0 0 auto;
+  width: var(--ps-color-size, 16px);
+  height: var(--ps-color-size, 16px);
+  min-width: var(--ps-color-size, 16px);
+  min-height: var(--ps-color-size, 16px);
+  border-radius: 50%;
+  pointer-events: none;
+  user-select: none;
+}
+
+.ps-color-dot-inner {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.14);
+  box-sizing: border-box;
+}
+
+.ps-color-dot--more .ps-color-dot-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ps-color-more-bg, #f1f5f9);
+  color: var(--ps-color-more-text, #475569);
+  font-size: var(--ps-color-more-font, calc(var(--ps-color-size, 16px) * 0.42));
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.1);
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .ps-product-colors {
+    gap: var(--ps-color-gap-mobile, var(--ps-color-gap, 5px));
+  }
+}
